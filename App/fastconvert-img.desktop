@@ -1,0 +1,30 @@
+[Desktop Entry]
+Actions=to png;to jpg;to webp;to ico;to mp3;
+Icon=eazy_convert_icon
+MimeType=image/*;
+Type=Service
+X-KDE-Priority=TopLevel
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-StartupNotify=false
+X-KDE-Submenu=Eazy convertor
+
+[Desktop Action to png]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F png
+Icon=eazy_convert_icon
+Name=to png 
+
+[Desktop Action to jpg]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F jpg
+Icon=eazy_convert_icon
+Name=to jpg
+
+[Desktop Action to webp]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F webp
+Icon=eazy_convert_icon
+Name=to webp 
+
+[Desktop Action to ico]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F ico
+Icon=eazy_convert_icon
+Name=to ico
+

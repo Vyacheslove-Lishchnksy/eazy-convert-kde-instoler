@@ -1,0 +1,25 @@
+[Desktop Entry]
+Actions=to wav;to mp3;to ogg;
+Icon=eazy_convert_icon
+MimeType=audio/*;
+Type=Service
+X-KDE-Priority=TopLevel
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+X-KDE-StartupNotify=false
+X-KDE-Submenu=Eazy convertor
+
+[Desktop Action to ogg]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F ogg
+Icon=eazy_convert_icon
+Name=to ogg
+
+[Desktop Action to mp3]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F mp3
+Icon=eazy_convert_icon
+Name=to mp3
+
+[Desktop Action to wav]
+Exec=konsole -e ~/.local/share/applications/fastconvert.sh %F wav
+Icon=eazy_convert_icon
+Name=to wav
+
